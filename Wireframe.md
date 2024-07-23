@@ -9,3 +9,12 @@
 # Signup
 
 ![Screenshot 2024-07-22 222853](https://github.com/user-attachments/assets/919031c0-ad80-4b22-96ab-ab9ad14bb755)
+
+# Dashboard light mode
+
+![Screenshot 2024-07-22 234322](https://github.com/user-attachments/assets/aecf9111-0026-4486-9911-a95caaea7af4)
+
+# Dashboard dark mode
+
+![Screenshot 2024-07-22 234404](https://github.com/user-attachments/assets/ca98469c-c2dd-4a7b-8a76-8382a6519e13)
+
