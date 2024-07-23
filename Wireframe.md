@@ -2,7 +2,7 @@
 
 ![Screenshot 2024-07-22 222722](https://github.com/user-attachments/assets/65496666-a6f4-42f9-9759-a4d2d4e031a2)
 
-- # Authentication
+# Authentication
 
 ## Login
 
