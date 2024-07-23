@@ -26,3 +26,27 @@
 
 ![Screenshot 2024-07-23 000344](https://github.com/user-attachments/assets/efe08db9-7a16-4377-846d-c8a1a4fdb1e7)
 
+# Account details light mode
+
+![Screenshot 2024-07-23 090246](https://github.com/user-attachments/assets/9539ae5b-c628-4803-aca1-2668c86da208)
+
+# Account details dark mode
+
+![Screenshot 2024-07-23 090327](https://github.com/user-attachments/assets/c3ccd9bb-4734-4a16-bc86-96d8c4a93989)
+
+# Update account details light mode
+
+![Screenshot 2024-07-23 090727](https://github.com/user-attachments/assets/971e49f1-cb47-4f29-8553-6ee2725efbc2)
+
+# Update account details dark mode
+
+![Screenshot 2024-07-23 090820](https://github.com/user-attachments/assets/1ad2166e-df7b-4099-909b-e725efe7c871)
+
+# Grade details light mode
+
+![Screenshot 2024-07-23 090905](https://github.com/user-attachments/assets/7f5358cd-8160-427c-a58e-243d255fc138)
+
+# Grade details dark mode
+
+![Screenshot 2024-07-23 090945](https://github.com/user-attachments/assets/ba8ad814-a9e2-42b5-8843-ee0829cb467e)
+
