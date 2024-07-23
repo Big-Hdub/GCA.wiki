@@ -50,3 +50,10 @@
 
 ![Screenshot 2024-07-23 090945](https://github.com/user-attachments/assets/ba8ad814-a9e2-42b5-8843-ee0829cb467e)
 
+# Lesson plan page light mode
+
+![Screenshot 2024-07-23 093139](https://github.com/user-attachments/assets/87a4ea02-c30a-4f7b-ba3c-8a13e04c4628)
+
+# Lesson plan page dark mode
+
+![Screenshot 2024-07-23 093242](https://github.com/user-attachments/assets/b18b3366-2a01-4ee7-9761-e9d63599c826)
