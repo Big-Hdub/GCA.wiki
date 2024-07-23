@@ -28,12 +28,12 @@
 
 ## Courses
 
-### Get all courses
+### Get all Courses
 - endpoint: `/api/courses/`
 - method: `GET`
 - body: `False`
 
-### Get details of a course by Id
+### Get details of a Course by Id
 - endpoint: `/api/courses/<int:course_id>`
 - method: `GET`
 - body: `False`
@@ -56,26 +56,26 @@
 ## Curriculum
 
 ### Get all Curriculum
-- endpoint: `/api/lessons/`
+- endpoint: `/api/curriculums/`
 - method: `GET`
 - body: `False`
 
-### Get details of a course by Id
-- endpoint: `/api/lessons/<int:lesson_id>`
+### Get details of a Curriculum by Id
+- endpoint: `/api/curriculums/<int:curriculum_id>`
 - method: `GET`
 - body: `False`
 
-### Create a Course
-- endpoint: `/api/lessons`
+### Create a Curriculum
+- endpoint: `/api/curriculums`
 - method: `POST`
 - body: `True`
 
-### Update a Course
-- endpoint: `/api/lessons/<int:lesson_id>`
+### Update a Curriculum
+- endpoint: `/api/curriculums/<int:curriculum_id>`
 - method: `PUT`
 - body: `True`
 
-### Delete a Course
-- endpoint: `/api/lessons/<int:lesson_id>`
+### Delete a Curriculum
+- endpoint: `/api/curriculums/<int:curriculum_id>`
 - method: `DELETE`
 - body: `False`
