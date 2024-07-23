@@ -18,3 +18,11 @@
 
 ![Screenshot 2024-07-22 234404](https://github.com/user-attachments/assets/ca98469c-c2dd-4a7b-8a76-8382a6519e13)
 
+# Courses light mode
+
+![Screenshot 2024-07-23 000253](https://github.com/user-attachments/assets/55ec887b-9b93-4e93-b9ea-6630317a3c62)
+
+# Courses dark mode
+
+![Screenshot 2024-07-23 000344](https://github.com/user-attachments/assets/efe08db9-7a16-4377-846d-c8a1a4fdb1e7)
+
