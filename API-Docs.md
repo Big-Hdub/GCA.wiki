@@ -2,7 +2,14 @@
 ### Signup
 - endpoint: `/api/auth/signup`
 - method: `POST`
-- body: `True`
+- body: {
+          'first_name': 'New',
+          'last_name': 'User',
+          'age': 20,
+          'email': 'user@email.com',
+          'username': 'newuser',
+          'password': 'password'
+        }
 
 ### Login
 - endpoint: `/api/auth/login`
