@@ -52,7 +52,8 @@
 
 # Feature: Curriculum
 
-- As an authorized user that has a role of student,  I want to see a page with a sidebar containing links to all available lessons and a list of uncomplete lessons past to present.
+- As an authorized user that has a role of student, I want to see a page with a sidebar containing links to all available lessons and a list of uncomplete lessons past to present.
+- As an authorized user that has a role of student, I want to be able to see a lesson details page.
 - As an authorized user that has a role of teacher or admin, I want to see a list students lesson summary for this course.
 - As an authorized user that has a role of teacher or admin, I want to be able to assign lessons and grade lessons by student.
 - As a site visitor, I want to be redirected to the landing page.
@@ -74,3 +75,7 @@
 - As an authorized user, I want to be able to add an image as my profile picture.
 - As an authorized user that has a role of admin, I want to be able to change the role of users.
 - As a site visitor, I want to be redirected to the landing page.
+
+# Feature: Account
+
+- As an authorized user, I want to be able to see all my account info.
