@@ -24,3 +24,7 @@
 * Users with role of teacher should be able to create all their student's grades.
 * Users with role of teacher should be able to update all their student's grades.
 * Users with role of teacher should be able to delete all their student's grades.
+
+### Settings
+* Users should be able to view their settings
+* Users should be able to update their settings
