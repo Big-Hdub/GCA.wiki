@@ -56,6 +56,9 @@
 - As an authorized user that has a role of student, I want to be able to see a lesson details page.
 - As an authorized user that has a role of teacher or admin, I want to see a list students lesson summary for this course.
 - As an authorized user that has a role of teacher or admin, I want to be able to assign lessons and grade lessons by student.
+- As an authorized user that has a role of teacher or admin, I want to be able to create lessons.
+- As an authorized user that has a role of teacher or admin, I want to be able to add images to lessons.
+- As an authorized user that has a role of teacher or admin, I want to be able to remove images from lessons.
 - As a site visitor, I want to be redirected to the landing page.
 
 # Feature: Grades
