@@ -56,3 +56,21 @@
 - As an authorized user that has a role of teacher or admin, I want to see a list students lesson summary for this course.
 - As an authorized user that has a role of teacher or admin, I want to be able to assign lessons and grade lessons by student.
 - As a site visitor, I want to be redirected to the landing page.
+
+# Feature: Grades
+
+- As an authorized user that has a role of student, I want to see a list of my grades by course.
+- As an authorized user that has a role of parent, I want to see a list of my children's grades by course.
+- As an authorized user that has a role of teacher, I want to see a list of my student's grades.
+- As an authorized user that has a role of teacher, I want to be able to grade students work.
+- As an authorized user that has a role of teacher, I want to be able to change grade on students work.
+- As an authorized user that has a role of admin, I want to see a list of grades for all students.
+- As a site visitor, I want to be redirected to the landing page.
+
+# Feature: Settings
+
+- As an authorized user, I want to be able to see all my settings.
+- As an authorized user, I want to be able to change my settings.
+- As an authorized user, I want to be able to add an image as my profile picture.
+- As an authorized user that has a role of admin, I want to be able to change the role of users.
+- As a site visitor, I want to be redirected to the landing page.
